@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "nama": "Laptop",
+        "kategori": "Elektronik",
+        "stok": 5,
+        "harga": 7000000
+    },
+    {
+        "id": 2,
+        "nama": "Meja",
+        "kategori": "Non Elektronik",
+        "stok": 10,
+        "harga": 500000
+    },
+    {
+        "id": 3,
+        "nama": "Printer",
+        "kategori": "Elektronik",
+        "stok": 2,
+        "harga": 2000000
+    },
+    {
+        "nama": "Kopi",
+        "kategori": "Non Elektronik",
+        "stok": 10,
+        "harga": 10000,
+        "id": 4
+    },
+    {
+        "nama": "Teh",
+        "kategori": "Non Elektronik",
+        "stok": 15,
+        "harga": 7000,
+        "id": 5
+    }
+]
