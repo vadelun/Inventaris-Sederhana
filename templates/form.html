@@ -1,0 +1,10 @@
+{% extends 'layout.html' %}{% block isi %}<h1>Form Barang</h1>
+<section>{% if error %}<p class="error">{{ error }}</p>{% endif %}<form method="post"><label>Nama<input name="nama"
+                required maxlength="100" value="{{ item.get('nama','') }}"></label><label>Kategori<select
+                name="kategori">{% for k in ['Elektronik','Non Elektronik'] %}<option {% if item.get('kategori')==k
+                    %}selected{% endif %}>{{ k }}</option>{% endfor %}</select></label><label>Stok<input type="number"
+                name="stok" min="0" max="1000000" required value="{{ item.get('stok','') }}"></label><label>Harga
+            (Rp)<input type="number" name="harga" min="0" max="1000000000" required
+                value="{{ item.get('harga','') }}"></label><button>Simpan</button> <a
+            href="{{ url_for('index') }}">Batal</a></form>
+</section>{% endblock %}

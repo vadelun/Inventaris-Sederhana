@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inventaris Barang</title>
+    <style>
+        body {
+            font: 16px system-ui, sans-serif;
+            background: #f4f6f9;
+            color: #17283c;
+            margin: 0
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 20px
+        }
+
+        nav {
+            background: #17334e;
+            color: white;
+            padding: 16px 24px
+        }
+
+        nav a {
+            color: white;
+            margin-right: 18px
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            border: 1px solid #dce3eb;
+            border-radius: 8px;
+            margin: 18px 0;
+            overflow: auto
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse
+        }
+
+        td,
+        th {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e1e5ea
+        }
+
+        a {
+            color: #125ca3
+        }
+
+        button,
+        .btn {
+            background: #185b91;
+            color: white;
+            padding: 8px 12px;
+            border: 0;
+            border-radius: 5px;
+            text-decoration: none;
+            cursor: pointer;
+            font: inherit
+        }
+
+        button.danger {
+            background: #a73535
+        }
+
+        input,
+        select {
+            display: block;
+            padding: 10px;
+            margin: 5px 0 18px;
+            width: 100%;
+            box-sizing: border-box;
+            border: 1px solid #bac5d0;
+            border-radius: 4px
+        }
+
+        form.inline {
+            display: inline
+        }
+
+        .error {
+            color: #a73535
+        }
+
+        .money {
+            font-size: 28px;
+            font-weight: bold
+        }
+
+        small {
+            color: #526477
+        }
+    </style>
+</head>
+
+<body>
+    <nav><a href="{{ url_for('index') }}">Inventaris</a><a href="{{ url_for('api_barang') }}">API JSON</a></nav>
+    <main>{% block isi %}{% endblock %}</main>
+</body>
+
+</html>
