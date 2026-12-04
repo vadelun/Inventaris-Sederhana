@@ -33,5 +33,12 @@
         "stok": 15,
         "harga": 7000,
         "id": 5
+    },
+    {
+        "nama": "kulkas",
+        "kategori": "Elektronik",
+        "stok": 100,
+        "harga": 1500000,
+        "id": 6
     }
 ]
