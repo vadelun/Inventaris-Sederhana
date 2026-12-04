@@ -1,0 +1,35 @@
+{% extends 'layout.html' %}{% block isi %}
+<h1>Inventaris Barang</h1>
+<section>Total nilai inventaris<div class="money">Rp{{ '{:,}'.format(total).replace(',', '.') }}</div><small>{{
+        daftar|length }} jenis barang</small></section><a class="btn" href="{{ url_for('form') }}">+ Tambah barang</a>
+<section>
+    <table>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nama</th>
+                <th>Kategori</th>
+                <th>Stok</th>
+                <th>Harga (Rp)</th>
+                <th>Nilai (Rp)</th>
+                <th>Garansi</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>{% for b in daftar %}<tr>
+                <td>{{ b.id }}</td>
+                <td>{{ b.nama }}</td>
+                <td>{{ b.kategori }}</td>
+                <td>{{ b.stok }}</td>
+                <td>{{ '{:,}'.format(b.harga).replace(',', '.') }}</td>
+                <td>{{ '{:,}'.format(hasil[b.id].nilai).replace(',', '.') }}</td>
+                <td>{{ hasil[b.id].garansi }}</td>
+                <td><a href="{{ url_for('form', id=b.id) }}">Edit</a>
+                    <form class="inline" method="post" action="{{ url_for('hapus', id=b.id) }}"
+                        onsubmit="return confirm('Hapus barang?')"><button class="danger">Hapus</button></form>
+                </td>
+            </tr>{% else %}<tr>
+                <td colspan="8">Belum ada barang.</td>
+            </tr>{% endfor %}</tbody>
+    </table>
+</section>{% endblock %}
